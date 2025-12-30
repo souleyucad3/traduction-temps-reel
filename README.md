@@ -309,7 +309,8 @@ Ce projet est sous licence MIT.
 
 ## 👥 Auteur
 
-Développé par votre équipe
+Développé par Souleymane Diallo et Alioune Badara Youme 
+Étudiants à L'école Supérieure polytechnique de Dakar
 
 ## 🙏 Remerciements
 
