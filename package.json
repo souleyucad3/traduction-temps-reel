@@ -1,0 +1,35 @@
+{
+  "name": "translationapp",
+  "version": "1.0.0",
+  "description": "Application de traduction en temps réel pour présentations",
+  "private": true,
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "install:backend": "cd backend && composer install",
+    "install:frontend": "cd frontend && npm install",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:reverb\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && php artisan serve",
+    "dev:reverb": "cd backend && php artisan reverb:start",
+    "dev:frontend": "cd frontend && npm run dev",
+    "setup": "npm run setup:backend && npm run setup:frontend",
+    "setup:backend": "cd backend && copy .env.example .env && php artisan key:generate && php artisan reverb:install",
+    "setup:frontend": "cd frontend && copy .env.example .env"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "translation",
+    "real-time",
+    "laravel",
+    "react",
+    "websocket",
+    "reverb",
+    "speech-to-text"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
